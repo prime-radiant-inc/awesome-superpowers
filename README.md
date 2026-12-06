@@ -27,6 +27,7 @@ A curated collection of community projects actively maintained using Superpowers
 - [opentypeless](https://github.com/tover0314-w/opentypeless) - An open-source AI voice-typing application for macOS, Windows, and Linux.
 - [Polynoia](https://github.com/JuneQQQ/polynoia) - A local-first workspace for AI coding agents with durable identities and scoped memory.
 - [auto-identity-remove](https://github.com/stephenlthorn/auto-identity-remove) - An automated data-broker opt-out application for macOS, Linux, and Windows.
+- [kwant](https://github.com/alexsergivan/kwant) - A self-hosted team of AI bots in one Rust binary, whose Dev mode can run coding work through Superpowers, BMad Method, OpenSpec, or Spec Kit.
 
 ## Plugins & Extensions
 
