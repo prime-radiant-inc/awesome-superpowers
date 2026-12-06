@@ -41,6 +41,10 @@
   description: An automated data-broker opt-out application for macOS, Linux, and Windows.
   url: https://github.com/stephenlthorn/auto-identity-remove
   author: stephenlthorn
+- name: kwant
+  description: A self-hosted team of AI bots in one Rust binary, whose Dev mode can run coding work through Superpowers, BMad Method, OpenSpec, or Spec Kit.
+  url: https://github.com/alexsergivan/kwant
+  author: alexsergivan
 - name: vscode-markdown-pdf
   description: A Visual Studio Code extension for exporting Markdown files to PDF and other formats.
   url: https://github.com/yzane/vscode-markdown-pdf
