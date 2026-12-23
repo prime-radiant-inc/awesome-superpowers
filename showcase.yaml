@@ -53,6 +53,10 @@
   description: A Chrome and Edge sidebar extension that provides an AI assistant using the current page context.
   url: https://github.com/AhYi8/browser-ai-assistant
   author: AhYi8
+- name: skill-patch
+  description: A Claude Code plugin that applies your own changes to a skill's text when it loads, leaving the installed files untouched.
+  url: https://github.com/humorless/skill-patch
+  author: humorless
 - name: DashClaw
   description: A policy and approval layer that intercepts risky AI-agent actions before execution.
   url: https://github.com/ucsandman/DashClaw
