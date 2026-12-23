@@ -33,6 +33,7 @@ A curated collection of community projects actively maintained using Superpowers
 - [vscode-markdown-pdf](https://github.com/yzane/vscode-markdown-pdf) - A Visual Studio Code extension for exporting Markdown files to PDF and other formats.
 - [GodotPrompter](https://github.com/jame581/GodotPrompter) - A plugin that provides Godot 4.x development skills to AI coding agents.
 - [browser-ai-assistant](https://github.com/AhYi8/browser-ai-assistant) - A Chrome and Edge sidebar extension that provides an AI assistant using the current page context.
+- [skill-patch](https://github.com/humorless/skill-patch) - A Claude Code plugin that applies your own changes to a skill's text when it loads, leaving the installed files untouched.
 
 ## CLI & Developer Tools
 
